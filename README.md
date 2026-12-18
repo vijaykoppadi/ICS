@@ -1,6 +1,6 @@
 https://haveibeenpwned.com/PwnedWebsites
 
-https://meet.google.com/ejt-yjiw-zkr
+https://meet.google.com/ibz-fsjy-nsz?authuser=0
 
 https://github.com/CoderBlee/Configuring-a-Honeypot-with-PentBox-on-Kali-Linux
 
